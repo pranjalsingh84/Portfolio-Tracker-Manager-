@@ -1,0 +1,1 @@
+// Sample src/index.js content
